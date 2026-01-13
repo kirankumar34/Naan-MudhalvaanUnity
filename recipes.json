@@ -1,0 +1,7 @@
+{
+  "tomato": ["Tomato Soup", "Tomato Pasta", "Bruschetta"],
+  "potato": ["Mashed Potato", "Potato Fry", "Aloo Sandwich"],
+  "egg": ["Omelette", "Egg Curry", "Boiled Egg"],
+  "milk": ["Milkshake", "Custard", "Pancakes"],
+  "onion": ["Onion Pakoda", "Curry Base", "French Onion Soup"]
+}
